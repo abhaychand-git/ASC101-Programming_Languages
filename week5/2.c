@@ -1,38 +1,20 @@
-//  Fibonacci series (first 10 terms).
-
+//  Fibonacci series .
 // Solution:
 
 #include<stdio.h>
-int main(){
-    int fun(int);////???????????????????????????????????????
-    int a = 0, b = 1, c = 1,m;
-    printf("%d\n",a);
-    printf("%d\n",b);
-    printf("%d\n",c);
-
-    c = c + b;
-    printf("%d\n",c);
-    m = fun(1);
-    printf("%d",m);
-
-
-}
-
-
-int fun(c){
-    int b = 1, x = 1;
-
-    x = 1 + b;
-    printf("%d\n",x);
-    if (x = 11){
-        printf("Done");
+int main()
+{
+    int a = 0, b = 1,x = 0, t; 
+    printf("Enter the number of terms: \n");
+    scanf("%d",&t);
+    printf("%d %d ", a, b);
+    for(int i=0; i<=t; i++)
+    {
+        x = a + b;
+        a = b;
+        b = x;
+        printf("%d ",x);
     }
-
-    else{
-        x = x + fun(c+1);
-        printf("%d",c);
-        return c;
-    }
-
+return 0;
 
 }
